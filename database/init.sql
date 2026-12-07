@@ -1,0 +1,38 @@
+CREATE TABLE IF NOT EXISTS produccion (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    fecha DATE NOT NULL,
+    cantidad_huevos INT NOT NULL,
+    observaciones VARCHAR(255)
+);
+
+INSERT INTO produccion (fecha, cantidad_huevos, observaciones) VALUES
+('2026-11-01', 48, 'Producción normal'),
+('2026-11-02', 52, 'Buena recolección'),
+('2026-11-03', 50, 'Producción estable'),
+('2026-11-04', 55, 'Sin novedades'),
+('2026-11-05', 47, 'Variación en la producción'),
+('2026-11-06', 58, 'Buena alimentación'),
+('2026-11-07', 54, 'Producción normal'),
+('2026-11-08', 60, 'Buena recolección'),
+('2026-11-09', 51, 'Sin novedades'),
+('2026-11-10', 56, 'Producción estable'),
+('2026-11-11', 62, 'Muy buena producción'),
+('2026-11-12', 53, 'Producción normal'),
+('2026-11-13', 49, 'Día de menor producción'),
+('2026-11-14', 57, 'Buena recolección'),
+('2026-11-15', 61, 'Producción favorable'),
+('2026-11-16', 55, 'Sin novedades'),
+('2026-11-17', 64, 'Muy buena producción'),
+('2026-11-18', 58, 'Producción normal'),
+('2026-11-19', 52, 'Buena recolección'),
+('2026-11-20', 59, 'Producción estable'),
+('2026-11-21', 63, 'Muy buena producción'),
+('2026-11-22', 56, 'Sin novedades'),
+('2026-11-23', 50, 'Producción normal'),
+('2026-11-24', 65, 'Mayor producción del mes'),
+('2026-11-25', 60, 'Buena recolección'),
+('2026-11-26', 54, 'Producción estable'),
+('2026-11-27', 62, 'Muy buena producción'),
+('2026-11-28', 57, 'Sin novedades'),
+('2026-11-29', 51, 'Producción normal'),
+('2026-11-30', 64, 'Muy buena producción');
