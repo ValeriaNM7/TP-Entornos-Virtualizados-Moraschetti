@@ -1,0 +1,10 @@
+
+# Archivo de configuración con contraseñas reales
+.env
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Visual Studio Code
+.vscode/
